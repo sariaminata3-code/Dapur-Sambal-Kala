@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — Dapur Sambal Kala</title>
+  <meta name="description" content="Dapur Sambal Kala — warung sambal modern racikan khas Bandung. Pedasnya Bikin Kangen.">
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
+
+  <!-- Tailwind (CDN) + konfigurasi warna/tipografi -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js?v=anim3"></script>
+
+  <!-- CSS kustom -->
+  <link rel="stylesheet" href="css/style.css?v=anim3">
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary selection:text-on-primary">
+<div class="topbar" id="topbar"><div class="site-container"></div></div>
+
+<header class="fixed top-14 left-0 right-0 z-40 bg-surface-container-lowest border-b border-outline-variant/40"><div class="h-20 site-container flex items-center justify-between"><a class="flex items-center gap-space-xs group" data-path="home" href="index.html"><span class="font-headline-md text-headline-md tracking-tight text-on-surface">Dapur <strong class="brand-sambal">SAMBAL</strong> Kala</span><span class="material-symbols-outlined text-primary text-[22px] transition-transform duration-200 group-hover:scale-125">local_fire_department</span></a><nav class="hidden lg:flex items-center gap-space-lg" data-active-classes="text-primary font-body-md-bold text-body-md-bold"><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="menu" href="menu.html">Menu</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="catering" href="catering.html">Catering</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="kerja-sama" href="kerja-sama.html">Kerja Sama</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="lokasi" href="lokasi.html">Lokasi &amp; Fasilitas</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="faq" href="faq.html">FAQ</a></nav><div class="flex items-center gap-space-md"><a class="h-[52px] px-[28px] rounded-full bg-primary-container text-on-primary font-button-text text-button-text inline-flex items-center justify-center transition-all hover:bg-primary active:translate-y-px" data-path="order-checkout" href="menu.html" data-order="checkout">Pesan Sekarang</a></div></div></header>
+
+<main class="w-full pt-[8.5rem] bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+
+<section class="fx-fade-load w-full bg-surface py-space-xl">
+<div class="site-container">
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-lg mb-space-xl">
+<div class="max-w-xl">
+<div class="inline-flex items-center gap-space-xs px-space-md py-1 rounded-full bg-surface-container-highest text-primary font-label-tag text-label-tag mb-space-sm uppercase tracking-wider">
+<span class="material-symbols-outlined text-[14px]">local_fire_department</span>
+<span>Racikan Pedas Khas Bandung</span>
+</div>
+<h1 class="font-display-hero text-display-hero text-on-surface tracking-tight leading-none mb-space-sm">
+            Menu Kala
+</div>
+<div class="p-space-md lg:max-w-lg w-full">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-space-xs">
+</div>
+</div>
+</div>
+<div class="sticky top-[8.5rem] z-30 py-space-sm bg-surface/90 backdrop-blur-md mb-space-xl">
+<div class="flex items-center gap-space-xs overflow-x-auto no-scrollbar py-1" role="group" aria-label="Kategori menu">
+<button class="filter-chip h-10 px-space-lg rounded-full font-body-md-bold text-body-md-bold transition-all whitespace-nowrap bg-primary-container text-on-primary" data-cat="semua" onclick="filterCategory('semua')" type="button">Semua</button>
+<button class="filter-chip h-10 px-space-lg rounded-full font-body-md-bold text-body-md-bold transition-all whitespace-nowrap bg-surface-container-high text-on-surface hover:bg-surface-container-highest" data-cat="main-course" onclick="filterCategory('main-course')" type="button">Main Course</button>
+<button class="filter-chip h-10 px-space-lg rounded-full font-body-md-bold text-body-md-bold transition-all whitespace-nowrap bg-surface-container-high text-on-surface hover:bg-surface-container-highest" data-cat="sambal-botolan" onclick="filterCategory('sambal-botolan')" type="button">Sambal Botolan</button>
+<button class="filter-chip h-10 px-space-lg rounded-full font-body-md-bold text-body-md-bold transition-all whitespace-nowrap bg-surface-container-high text-on-surface hover:bg-surface-container-highest" data-cat="camilan" onclick="filterCategory('camilan')" type="button">Camilan</button>
+<button class="filter-chip h-10 px-space-lg rounded-full font-body-md-bold text-body-md-bold transition-all whitespace-nowrap bg-surface-container-high text-on-surface hover:bg-surface-container-highest" data-cat="minuman" onclick="filterCategory('minuman')" type="button">Minuman</button>
+</div>
+</div>
+<div class="category-block space-y-space-lg mb-space-xl" data-section="main-course" id="section-main-course">
+<div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-space-xs">
+<div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-primary text-[28px]">restaurant</span><h2 class="font-headline-lg text-headline-lg text-on-surface">Main Course</h2></div>
+</div>
+<div class="menu-row" data-menu-row>
+<div class="menu-item-card bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col justify-between ring-outline" data-category="main-course">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container-highest overflow-hidden">
+<img alt="Ikan dori goreng dengan sambal terasi di atas nasi putih" class="menu-photo w-full h-full object-cover product-fx" loading="lazy" src="images/menu/ikan-dori-sambal-terasi.jpg"/>
+
+</div>
+<div class="p-space-lg">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Ikan Dori Sambal Terasi</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">Dori goreng tepung lembut berpadu sambal terasi matang khas Bandung yang harum.</p>
+</div>
+</div>
+<div class="px-space-lg pb-space-lg pt-0 flex items-center justify-between gap-space-sm">
+<span class="px-space-sm py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-price-lg text-price-lg">Rp26.000</span>
+<button class="h-11 px-space-lg rounded-full bg-primary-container text-on-primary font-button-text text-button-text flex items-center gap-1 hover:bg-primary active:translate-y-px transition-all" onclick="addToOrder('Ikan Dori Sambal Terasi', '26000')" type="button"><span>Pesan</span><span class="material-symbols-outlined text-[16px]">add</span></button>
+</div>
+</div><div class="menu-item-card bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col justify-between ring-outline" data-category="main-course">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container-highest overflow-hidden">
+<img alt="Tempe penyet dengan sambal bawang dan nasi putih" class="menu-photo w-full h-full object-cover product-fx" loading="lazy" src="images/menu/tempe-penyet.jpg"/>
+<span class="absolute top-3 left-3 bg-tertiary-fixed text-on-tertiary-fixed px-space-sm py-0.5 rounded-full font-label-tag text-label-tag font-bold">Vegetarian</span>
+</div>
+<div class="p-space-lg">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Tempe Penyet</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">Tempe goreng gurih dipenyet sambal bawang panas, ditemani lalapan segar.</p>
+</div>
+</div>
+<div class="px-space-lg pb-space-lg pt-0 flex items-center justify-between gap-space-sm">
+<span class="px-space-sm py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-price-lg text-price-lg">Rp18.000</span>
+<button class="h-11 px-space-lg rounded-full bg-primary-container text-on-primary font-button-text text-button-text flex items-center gap-1 hover:bg-primary active:translate-y-px transition-all" onclick="addToOrder('Tempe Penyet', '18000')" type="button"><span>Pesan</span><span class="material-symbols-outlined text-[16px]">add</span></button>
+</div>
+</div><div class="menu-item-card bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col justify-between ring-outline" data-category="main-course">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container-highest overflow-hidden">
+<img alt="Beef rendang dengan nasi putih dan sambal hijau" class="menu-photo w-full h-full object-cover product-fx" loading="lazy" src="images/menu/beef-rendang-bowl.jpg"/>
+<span class="absolute top-3 left-3 bg-tertiary-fixed text-on-tertiary-fixed px-space-sm py-0.5 rounded-full font-label-tag text-label-tag font-bold">Chef Rec</span>
+</div>
+<div class="p-space-lg">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Beef Rendang Bowl</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">Rendang sapi empuk dengan bumbu pekat santan karamelisasi dan rempah Nusantara.</p>
+</div>
+</div>
+<div class="px-space-lg pb-space-lg pt-0 flex items-center justify-between gap-space-sm">
+<span class="px-space-sm py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-price-lg text-price-lg">Rp32.000</span>
+<button class="h-11 px-space-lg rounded-full bg-primary-container text-on-primary font-button-text text-button-text flex items-center gap-1 hover:bg-primary active:translate-y-px transition-all" onclick="addToOrder('Beef Rendang Bowl', '32000')" type="button"><span>Pesan</span><span class="material-symbols-outlined text-[16px]">add</span></button>
+</div>
+</div><div class="menu-item-card bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col justify-between ring-outline" data-category="main-course">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container-highest overflow-hidden">
+<img alt="Cumi sambal ijo dengan nasi putih" class="menu-photo w-full h-full object-cover product-fx" loading="lazy" src="images/menu/cumi-sambal-ijo.jpg"/>
+
+</div>
+<div class="p-space-lg">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Cumi Sambal Ijo</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">Cumi segar dengan sambal hijau khas Minang yang gurih, pedas aromatik, dan sedikit asam segar.</p>
+</div>
+</div>
+<div class="px-space-lg pb-space-lg pt-0 flex items-center justify-between gap-space-sm">
+<span class="px-space-sm py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-price-lg text-price-lg">Rp30.000</span>
+<button class="h-11 px-space-lg rounded-full bg-primary-container text-on-primary font-button-text text-button-text flex items-center gap-1 hover:bg-primary active:translate-y-px transition-all" onclick="addToOrder('Cumi Sambal Ijo', '30000')" type="button"><span>Pesan</span><span class="material-symbols-outlined text-[16px]">add</span></button>
+</div>
+</div><div class="menu-item-card bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col justify-between ring-outline" data-category="main-course">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container-highest overflow-hidden">
+<img alt="Ayam geprek dengan sambal matah di atas nasi putih" class="menu-photo w-full h-full object-cover product-fx" loading="lazy" src="images/menu/ayam-geprek-sambal-matah.jpg"/>
+<span class="absolute top-3 left-3 bg-tertiary-fixed text-on-tertiary-fixed px-space-sm py-0.5 rounded-full font-label-tag text-label-tag font-bold">Favorit</span>
+</div>
+<div class="p-space-lg">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Ayam Geprek Sambal Matah</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">Ayam goreng tepung renyah dengan sambal matah segar racikan serai dan minyak kelapa.</p>
+</div>
+</div>
+<div class="px-space-lg pb-space-lg pt-0 flex items-center justify-between gap-space-sm">
+<span class="px-space-sm py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-price-lg text-price-lg">Rp22.000</span>
+<button class="h-11 px-space-lg rounded-full bg-primary-container text-on-primary font-button-text text-button-text flex items-center gap-1 hover:bg-primary active:translate-y-px transition-all" onclick="addToOrder('Ayam Geprek Sambal Matah', '22000')" type="button"><span>Pesan</span><span class="material-symbols-outlined text-[16px]">add</span></button>
+</div>
+</div>
+</div>
+</div><div class="category-block space-y-space-lg mb-space-xl" data-section="sambal-botolan" id="section-sambal-botolan">
+<div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-space-xs">
+<div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-primary text-[28px]">local_fire_department</span><h2 class="font-headline-lg text-headline-lg text-on-surface">Sambal Botolan</h2></div>
+</div>
+<div class="menu-row" data-menu-row>
+<div class="menu-item-card bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col justify-between ring-outline" data-category="sambal-botolan">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container-highest overflow-hidden"><img alt="Sambal botolan Kala Matah" class="menu-photo product-fx w-full h-full object-cover" loading="lazy" referrerpolicy="no-referrer" src="images/sambal/sambal matah.jpeg"/><span class="absolute top-3 left-3 bg-surface-container-lowest/95 text-on-surface px-space-sm py-0.5 rounded-full font-label-tag text-label-tag font-bold">150 g</span></div>
+<div class="p-space-lg"><h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Sambal Matah</h3><p class="font-body-md text-body-md text-on-surface-variant">Segar, wangi serai dan daun jeruk</p></div>
+</div>
+<div class="px-space-lg pb-space-lg pt-0 flex items-center justify-between gap-space-sm">
+<span class="px-space-sm py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-price-lg text-price-lg">Rp35.000</span>
+<button class="h-11 px-space-lg rounded-full bg-primary-container text-on-primary font-button-text text-button-text flex items-center gap-1 hover:bg-primary active:translate-y-px transition-all" onclick="addToOrder('Sambal Matah Botolan 150 g', '35000', false)" type="button"><span>Pesan</span><span class="material-symbols-outlined text-[16px]">add</span></button>
+</div></div><div class="menu-item-card bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col justify-between ring-outline" data-category="sambal-botolan">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container-highest overflow-hidden"><img alt="Sambal botolan Kala Terasi" class="menu-photo product-fx w-full h-full object-cover" loading="lazy" referrerpolicy="no-referrer" src="images/sambal/sambal terasi.jpeg"/><span class="absolute top-3 left-3 bg-surface-container-lowest/95 text-on-surface px-space-sm py-0.5 rounded-full font-label-tag text-label-tag font-bold">150 g</span></div>
+<div class="p-space-lg"><h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Sambal Terasi</h3><p class="font-body-md text-body-md text-on-surface-variant">Pekat, gurih terasi asli pilihan</p></div>
+</div>
+<div class="px-space-lg pb-space-lg pt-0 flex items-center justify-between gap-space-sm">
+<span class="px-space-sm py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-price-lg text-price-lg">Rp40.000</span>
+<button class="h-11 px-space-lg rounded-full bg-primary-container text-on-primary font-button-text text-button-text flex items-center gap-1 hover:bg-primary active:translate-y-px transition-all" onclick="addToOrder('Sambal Terasi Botolan 150 g', '40000', false)" type="button"><span>Pesan</span><span class="material-symbols-outlined text-[16px]">add</span></button>
+</div></div><div class="menu-item-card bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col justify-between ring-outline" data-category="sambal-botolan">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container-highest overflow-hidden"><img alt="Sambal botolan Kala Bawang" class="menu-photo product-fx w-full h-full object-cover" loading="lazy" referrerpolicy="no-referrer" src="images/sambal/sambal bawang.jpeg"/><span class="absolute top-3 left-3 bg-surface-container-lowest/95 text-on-surface px-space-sm py-0.5 rounded-full font-label-tag text-label-tag font-bold">150 g</span></div>
+<div class="p-space-lg"><h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Sambal Bawang</h3><p class="font-body-md text-body-md text-on-surface-variant">Pedas gurih bawang yang nagih</p></div>
+</div>
+<div class="px-space-lg pb-space-lg pt-0 flex items-center justify-between gap-space-sm">
+<span class="px-space-sm py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-price-lg text-price-lg">Rp45.000</span>
+<button class="h-11 px-space-lg rounded-full bg-primary-container text-on-primary font-button-text text-button-text flex items-center gap-1 hover:bg-primary active:translate-y-px transition-all" onclick="addToOrder('Sambal Bawang Botolan 150 g', '45000', false)" type="button"><span>Pesan</span><span class="material-symbols-outlined text-[16px]">add</span></button>
+</div></div>
+</div>
+<div class="menu-item-card bg-surface-container-low rounded-[24px] p-space-lg md:p-space-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-center ring-outline" data-category="sambal-botolan">
+<div class="lg:col-span-7 flex flex-col gap-space-sm">
+<span class="self-start bg-primary-container text-on-primary font-label-tag text-label-tag px-space-md py-space-xs rounded-full">Hemat Rp10.000</span>
+<h3 class="font-headline-lg text-headline-lg text-on-surface">Paket Trio Kala</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">Sambal matah, terasi, dan bawang dalam satu kotak. Pas untuk oleh-oleh atau stok lauk di rumah. Tahan sekitar 3 minggu di lemari es, tanpa pengawet buatan.</p>
+<div class="flex flex-wrap items-baseline gap-space-md"><span class="font-price-lg text-[32px] leading-none text-primary font-extrabold">Rp110.000</span><span class="font-headline-sm text-headline-sm text-outline line-through">Rp120.000</span><span class="font-body-sm text-body-sm text-on-surface-variant">3 botol x 150 g</span></div>
+<button class="h-11 px-space-lg rounded-full bg-primary-container text-on-primary font-button-text text-button-text flex items-center gap-1 hover:bg-primary active:translate-y-px transition-all self-start !h-12 !px-8" onclick="addToOrder('Paket Bundling Trio Kala', '110000', false)" type="button"><span>Tambah paket ke keranjang</span><span class="material-symbols-outlined text-[18px]">shopping_bag</span></button>
+</div>
+<div class="lg:col-span-5"><div class="w-full aspect-[16/10] rounded-2xl overflow-hidden bg-surface-container-high"><img alt="Paket Trio Kala berisi tiga toples sambal botolan" class="product-fx w-full h-full object-cover" loading="lazy" referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTteQBRnVQmDqMGmUGxQwZu8BM_OG60VGwLf9k9QK1Phozwvt7CDLby8COOU9F-0ZNpbJaOAWwhbgd11jcSIffJ_kPqOx1jniK-_59uSNXKb8FcKk9GTyPKN0qt3o0C9YtAxcs-fztykP8AJZUd3wWBG5gIO9H1DXFD0q0tY8mHzMeCS0Mj9CLxK6_0Izq-Lt6tN114o1814fvZsjAqLG28YU35cTaj4i2sFC6ETs"/></div></div>
+</div>
+</div><div class="category-block space-y-space-lg mb-space-xl" data-section="camilan" id="section-camilan">
+<div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-space-xs">
+<div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-primary text-[28px]">tapas</span><h2 class="font-headline-lg text-headline-lg text-on-surface">Camilan</h2></div>
+</div>
+<div class="menu-row" data-menu-row>
+<div class="menu-item-card bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col justify-between ring-outline" data-category="camilan">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container-highest overflow-hidden">
+<img alt="Kentang goreng bergelombang dengan bumbu balado" class="menu-photo w-full h-full object-cover product-fx" loading="lazy" src="images/menu/kentang-goreng-balado.jpg"/>
+
+</div>
+<div class="p-space-lg">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Kentang Goreng Bumbu Balado</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">Kentang goreng garing dibalut bumbu balado pedas manis gurih yang nagih.</p>
+</div>
+</div>
+<div class="px-space-lg pb-space-lg pt-0 flex items-center justify-between gap-space-sm">
+<span class="px-space-sm py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-price-lg text-price-lg">Rp13.000</span>
+<button class="h-11 px-space-lg rounded-full bg-primary-container text-on-primary font-button-text text-button-text flex items-center gap-1 hover:bg-primary active:translate-y-px transition-all" onclick="addToOrder('Kentang Goreng Bumbu Balado', '13000')" type="button"><span>Pesan</span><span class="material-symbols-outlined text-[16px]">add</span></button>
+</div>
+</div><div class="menu-item-card bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col justify-between ring-outline" data-category="camilan">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container-highest overflow-hidden">
+<img alt="Pisang goreng dengan keju parut dan taburan cokelat" class="menu-photo w-full h-full object-cover product-fx" loading="lazy" src="images/menu/pisang-goreng-keju.jpg"/>
+
+</div>
+<div class="p-space-lg">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Pisang Goreng Keju</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">Pisang raja legit digoreng renyah dengan limpahan keju parut tebal.</p>
+</div>
+</div>
+<div class="px-space-lg pb-space-lg pt-0 flex items-center justify-between gap-space-sm">
+<span class="px-space-sm py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-price-lg text-price-lg">Rp14.000</span>
+<button class="h-11 px-space-lg rounded-full bg-primary-container text-on-primary font-button-text text-button-text flex items-center gap-1 hover:bg-primary active:translate-y-px transition-all" onclick="addToOrder('Pisang Goreng Keju', '14000', false)" type="button"><span>Pesan</span><span class="material-symbols-outlined text-[16px]">add</span></button>
+</div>
+</div><div class="menu-item-card bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col justify-between ring-outline" data-category="camilan">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container-highest overflow-hidden">
+<img alt="Tahu crispy dengan sambal dabu-dabu" class="menu-photo w-full h-full object-cover product-fx" loading="lazy" src="images/menu/tahu-crispy-dabu-dabu.jpg"/>
+
+</div>
+<div class="p-space-lg">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Tahu Crispy Sambal Dabu-dabu</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">Tahu garing luar lembut dalam, dengan sambal dabu-dabu segar di atasnya.</p>
+</div>
+</div>
+<div class="px-space-lg pb-space-lg pt-0 flex items-center justify-between gap-space-sm">
+<span class="px-space-sm py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-price-lg text-price-lg">Rp12.000</span>
+<button class="h-11 px-space-lg rounded-full bg-primary-container text-on-primary font-button-text text-button-text flex items-center gap-1 hover:bg-primary active:translate-y-px transition-all" onclick="addToOrder('Tahu Crispy Sambal Dabu-dabu', '12000')" type="button"><span>Pesan</span><span class="material-symbols-outlined text-[16px]">add</span></button>
+</div>
+</div>
+</div>
+</div><div class="category-block space-y-space-lg mb-space-xl" data-section="minuman" id="section-minuman">
+<div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-space-xs">
+<div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-primary text-[28px]">local_bar</span><h2 class="font-headline-lg text-headline-lg text-on-surface">Minuman</h2></div>
+</div>
+<div class="menu-row" data-menu-row>
+<div class="menu-item-card bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col justify-between ring-outline" data-category="minuman">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container-highest overflow-hidden">
+<img alt="Es teh tarik dalam gelas dengan sedotan" class="menu-photo w-full h-full object-cover product-fx" loading="lazy" src="images/menu/teh-tarik.jpg"/>
+<span class="absolute top-3 left-3 bg-tertiary-fixed text-on-tertiary-fixed px-space-sm py-0.5 rounded-full font-label-tag text-label-tag font-bold">Pereda Pedas</span>
+</div>
+<div class="p-space-lg">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Teh Tarik</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">Teh hitam wangi berpadu susu berbuih lembut, pereda pedas paling juara.</p>
+</div>
+</div>
+<div class="px-space-lg pb-space-lg pt-0 flex items-center justify-between gap-space-sm">
+<span class="px-space-sm py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-price-lg text-price-lg">Rp10.000</span>
+<button class="h-11 px-space-lg rounded-full bg-primary-container text-on-primary font-button-text text-button-text flex items-center gap-1 hover:bg-primary active:translate-y-px transition-all" onclick="addToOrder('Teh Tarik', '10000', false)" type="button"><span>Pesan</span><span class="material-symbols-outlined text-[16px]">add</span></button>
+</div>
+</div><div class="menu-item-card bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col justify-between ring-outline" data-category="minuman">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container-highest overflow-hidden">
+<img alt="Es kopi susu gula aren" class="menu-photo w-full h-full object-cover product-fx" loading="lazy" src="images/menu/kopi-susu-gula-aren.jpg"/>
+
+</div>
+<div class="p-space-lg">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Kopi Susu Gula Aren</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">Kopi dan susu segar creamy dengan lelehan gula aren murni.</p>
+</div>
+</div>
+<div class="px-space-lg pb-space-lg pt-0 flex items-center justify-between gap-space-sm">
+<span class="px-space-sm py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-price-lg text-price-lg">Rp18.000</span>
+<button class="h-11 px-space-lg rounded-full bg-primary-container text-on-primary font-button-text text-button-text flex items-center gap-1 hover:bg-primary active:translate-y-px transition-all" onclick="addToOrder('Kopi Susu Gula Aren', '18000', false)" type="button"><span>Pesan</span><span class="material-symbols-outlined text-[16px]">add</span></button>
+</div>
+</div><div class="menu-item-card bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col justify-between ring-outline" data-category="minuman">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container-highest overflow-hidden">
+<img alt="Es jeruk dengan irisan jeruk" class="menu-photo w-full h-full object-cover product-fx" loading="lazy" src="images/menu/es-jeruk.jpg"/>
+
+</div>
+<div class="p-space-lg">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Es Jeruk</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">Perasan jeruk manis asli, dingin dan menyegarkan tenggorokan.</p>
+</div>
+</div>
+<div class="px-space-lg pb-space-lg pt-0 flex items-center justify-between gap-space-sm">
+<span class="px-space-sm py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-price-lg text-price-lg">Rp8.000</span>
+<button class="h-11 px-space-lg rounded-full bg-primary-container text-on-primary font-button-text text-button-text flex items-center gap-1 hover:bg-primary active:translate-y-px transition-all" onclick="addToOrder('Es Jeruk', '8000', false)" type="button"><span>Pesan</span><span class="material-symbols-outlined text-[16px]">add</span></button>
+</div>
+</div><div class="menu-item-card bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col justify-between ring-outline" data-category="minuman">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container-highest overflow-hidden">
+<img alt="Es teh manis dengan daun mint" class="menu-photo w-full h-full object-cover product-fx" loading="lazy" src="images/menu/es-teh.jpg"/>
+
+</div>
+<div class="p-space-lg">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Es Teh</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">Teh hitam dingin yang manis pas dengan daun mint, penawar pedas paling simpel.</p>
+</div>
+</div>
+<div class="px-space-lg pb-space-lg pt-0 flex items-center justify-between gap-space-sm">
+<span class="px-space-sm py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-price-lg text-price-lg">Rp6.000</span>
+<button class="h-11 px-space-lg rounded-full bg-primary-container text-on-primary font-button-text text-button-text flex items-center gap-1 hover:bg-primary active:translate-y-px transition-all" onclick="addToOrder('Es Teh', '6000', false)" type="button"><span>Pesan</span><span class="material-symbols-outlined text-[16px]">add</span></button>
+</div>
+</div>
+</div>
+</div>
+<div class="w-full bg-inverse-surface text-inverse-on-surface rounded-xl p-space-lg md:p-space-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<div class="lg:col-span-6 flex flex-col gap-space-xs">
+<div class="inline-flex items-center gap-space-xs text-tertiary-fixed font-label-tag text-label-tag mb-space-xs uppercase tracking-wider">
+<span class="material-symbols-outlined text-[16px]">moped</span>
+<span>Layanan Antar Cepat</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-surface-container-lowest">
+              Pesan lewat mana?
+            </h2>
+<p class="font-body-lg text-body-lg text-surface-container-high max-w-md">
+              Makan langsung di warung atau santap nyaman di kos &amp; kantor. Kami siap kirim hangat-hangat lewat mitra terpercaya.
+            </p>
+<div class="flex items-center gap-space-md mt-space-sm text-surface-dim font-body-sm text-body-sm">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">check_circle</span>
+                Dibuat Segar Tiap Pesanan
+              </span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">check_circle</span>
+                Kemasan Aman Anti Bocor
+              </span>
+</div>
+</div>
+<div class="lg:col-span-6 flex flex-col gap-space-md">
+<a class="h-[52px] px-[28px] rounded-full bg-secondary text-on-secondary font-button-text text-button-text flex items-center justify-center gap-space-sm hover:bg-on-secondary-fixed-variant active:translate-y-px transition-all shadow-[0_10px_25px_-5px_rgba(74, 10, 12,0.18)]" href="https://wa.me/" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Pesan via WhatsApp (Respon Cepat)</span>
+</a>
+<div class="grid grid-cols-3 gap-space-sm">
+<a class="h-12 rounded-full bg-surface-container-lowest/10 hover:bg-surface-container-lowest/20 text-surface-container-lowest font-button-text text-body-sm-bold flex items-center justify-center transition-all" href="#" data-link="gofood">
+<span>GoFood</span>
+</a>
+<a class="h-12 rounded-full bg-surface-container-lowest/10 hover:bg-surface-container-lowest/20 text-surface-container-lowest font-button-text text-body-sm-bold flex items-center justify-center transition-all" href="#" data-link="grabfood">
+<span>GrabFood</span>
+</a>
+<a class="h-12 rounded-full bg-surface-container-lowest/10 hover:bg-surface-container-lowest/20 text-surface-container-lowest font-button-text text-body-sm-bold flex items-center justify-center transition-all" href="#" data-link="shopeefood">
+<span>ShopeeFood</span>
+</a>
+</div>
+<p class="font-body-sm text-body-sm text-surface-dim text-center">
+              Jam operasional dapur: 10.00 - 22.00 WIB setiap hari. Jl. Dipati Ukur No. 27, Bandung.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+</div></main>
+
+<!-- Tombol WhatsApp melayang -->
+<aside class="fixed bottom-space-lg right-space-lg z-50">
+  <a class="h-[56px] px-[36px] rounded-full bg-secondary text-on-secondary font-button-text text-button-text flex items-center gap-space-sm shadow-[0_10px_25px_-5px_rgba(74,10,12,0.18),0_8px_10px_-6px_rgba(74,10,12,0.10)] transition-all hover:bg-on-secondary-fixed-variant active:translate-y-px"
+     href="https://wa.me/" data-order="chat" rel="noopener noreferrer" target="_blank">
+    <span class="material-symbols-outlined text-[20px]">chat</span>
+    <span>Pesan via WhatsApp</span>
+  </a>
+</aside>
+
+<!-- Footer -->
+<footer class="w-full bg-inverse-surface text-inverse-on-surface border-t border-outline-variant/20 pt-space-xl pb-space-lg">
+  <div class="site-container">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-desktop pb-space-xl">
+
+      <!-- Brand -->
+      <div class="lg:col-span-4 flex flex-col gap-space-sm">
+        <div class="flex items-center gap-space-xs">
+          <span class="font-headline-md text-headline-md tracking-tight text-surface-container-lowest">Dapur Sambal Kala</span>
+          <span class="material-symbols-outlined text-primary-fixed-dim text-[20px]">local_fire_department</span>
+        </div>
+        <p class="font-body-md text-body-md text-surface-dim font-medium italic">Pedasnya Bikin Kangen</p>
+        <p class="font-body-sm text-body-sm text-surface-container-high max-w-sm mt-space-xs">
+          Warung sambal modern racikan khas Bandung dengan bumbu rempah terasi matang dan cabe rawit pilihan.
+        </p>
+      </div>
+
+      <!-- Navigasi Cepat -->
+<div class="lg:col-span-2 flex flex-col gap-space-xs">
+  <h4 class="font-headline-sm text-headline-sm text-surface-container-lowest mb-space-xs">Navigasi Cepat</h4>
+  <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="menu.html">Menu</a>
+  <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="catering.html">Catering</a>
+  <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="kerja-sama.html">Kerja Sama</a>
+  <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="lokasi.html">Lokasi &amp; Fasilitas</a>
+  <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="faq.html">FAQ</a>
+</div>
+
+      <!-- Lokasi & Jam Buka -->
+      <div class="lg:col-span-2 flex flex-col gap-space-xs">
+        <h4 class="font-headline-sm text-headline-sm text-surface-container-lowest mb-space-xs">Lokasi &amp; Jam Buka</h4>
+        <p class="font-body-md text-body-md text-surface-container-high">Jl. Dipati Ukur No. 27, Bandung</p>
+        <p class="font-body-sm text-body-sm text-surface-dim">Setiap hari 10.00 - 22.00 WIB</p>
+      </div>
+
+      <!-- Pesan Online -->
+      <div class="lg:col-span-2 flex flex-col gap-space-xs">
+        <h4 class="font-headline-sm text-headline-sm text-surface-container-lowest mb-space-xs">Pesan Online</h4>
+        <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="#" data-link="gofood">GoFood</a>
+        <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="#" data-link="grabfood">GrabFood</a>
+        <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="#" data-link="shopeefood">ShopeeFood</a>
+      </div>
+
+      <!-- Kontak Kami -->
+      <div class="lg:col-span-2 flex flex-col gap-space-xs">
+        <h4 class="font-headline-sm text-headline-sm text-surface-container-lowest mb-space-xs">Kontak Kami</h4>
+        <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="#" data-link="instagram">Instagram @dapursambalkala</a>
+        <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="#" data-link="tiktok">TikTok @dapursambalkala</a>
+      </div>
+
+    </div>
+
+    <!-- Hak cipta -->
+    <div class="pt-space-lg border-t border-outline-variant/15 flex flex-col md:flex-row items-center justify-between gap-space-md">
+      <p class="font-body-sm text-body-sm text-surface-dim text-center md:text-left">© 2026 Dapur Sambal Kala.</p>
+    </div>
+  </div>
+</footer>
+  <script src="js/main.js?v=anim3"></script>
+  <script src="js/search-data.js?v=anim3"></script>
+  <script src="js/search.js?v=anim3"></script>
+  <script src="js/menu.js?v=anim3"></script>
+</body>
+</html>

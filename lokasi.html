@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lokasi &amp; Fasilitas — Dapur Sambal Kala</title>
+  <meta name="description" content="Dapur Sambal Kala — warung sambal modern racikan khas Bandung. Pedasnya Bikin Kangen.">
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
+
+  <!-- Tailwind (CDN) + konfigurasi warna/tipografi -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js?v=anim3"></script>
+
+  <!-- CSS kustom -->
+  <link rel="stylesheet" href="css/style.css?v=anim3">
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary selection:text-on-primary">
+<div class="topbar" id="topbar"><div class="site-container"></div></div>
+
+<header class="fixed top-14 left-0 right-0 z-40 bg-surface-container-lowest border-b border-outline-variant/40"><div class="h-20 site-container flex items-center justify-between"><a class="flex items-center gap-space-xs group" data-path="beranda" href="index.html"><span class="font-headline-md text-headline-md tracking-tight text-on-surface">Dapur <strong class="brand-sambal">SAMBAL</strong> Kala</span><span class="material-symbols-outlined text-primary text-[22px] transition-transform duration-200 group-hover:scale-125">local_fire_department</span></a><nav class="hidden lg:flex items-center gap-space-lg" data-active-classes="text-primary font-body-md-bold text-body-md-bold"><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="menu" href="menu.html">Menu</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="catering" href="catering.html">Catering</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="kerja-sama" href="kerja-sama.html">Kerja Sama</a><a class="font-body-md text-body-md hover:text-on-surface transition-colors text-primary font-body-md-bold" data-path="lokasi" href="lokasi.html">Lokasi &amp; Fasilitas</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="faq" href="faq.html">FAQ</a></nav><div class="flex items-center gap-space-md"><a class="h-[52px] px-[28px] rounded-full bg-primary-container text-on-primary font-button-text text-button-text inline-flex items-center justify-center transition-all hover:bg-primary active:translate-y-px" data-path="pesan-sekarang" href="menu.html" data-order="checkout">Pesan Sekarang</a></div></div></header>
+
+<main class="w-full pt-[8.5rem] bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- Active state sync helper for header navigation -->
+
+<!-- 1. Hero & Header Section -->
+
+<section class="fx-fade-load w-full bg-surface-container-low py-space-xl">
+<div class="site-container">
+<div class="flex flex-col items-start max-w-3xl">
+<h1 class="font-display-hero text-display-hero text-on-surface tracking-tight mb-space-sm">
+          Lokasi &amp; Fasilitas
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-space-lg max-w-2xl leading-relaxed">
+          Makan di tempat atau bawa pulang di kedai santai Dipati Ukur. Alamat, peta, dan jam buka ada di bawah.
+        </p>
+<!-- Quick Badges Row -->
+<div class="flex flex-wrap items-center gap-space-xs sm:gap-space-sm pt-space-xs">
+<div class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface font-body-sm text-body-sm shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">table_restaurant</span>
+<span class="font-medium">60 Kursi Santap</span>
+</div>
+<div class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface font-body-sm text-body-sm shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-tertiary">schedule</span>
+<span class="font-medium">Buka Setiap Hari 10.00 - 22.00 WIB</span>
+</div>
+<div class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface font-body-sm text-body-sm shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">wifi</span>
+<span class="font-medium">Wi-Fi &amp; Colokan Ramah Nugas</span>
+</div>
+<div class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface font-body-sm text-body-sm shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-outline">directions_car</span>
+<span class="font-medium">Parkir Motor &amp; 5 Slot Mobil</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 2. Main Section: Outlet Utama Dipati Ukur (FR-70, FR-71, FR-72) -->
+
+<section class="fx-fade w-full bg-surface-container-lowest py-space-xl">
+<div class="site-container">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-start">
+<!-- Left Column: Details, Facilities, Payment -->
+<div class="lg:col-span-6 flex flex-col">
+<div class="flex items-center gap-space-sm flex-wrap mb-space-xs">
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Outlet Utama Dipati Ukur</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+            Buka untuk Umum / Dine-in &amp; Takeaway
+          </p>
+<!-- Key Metadata Blocks -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-space-sm mb-space-lg">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px] mt-0.5">location_on</span>
+<div class="flex flex-col">
+<span class="font-body-md-bold text-body-md-bold text-on-surface">Alamat Lengkap</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Jl. Dipati Ukur No. 27, Lebakgede, Kec. Coblong, Kota Bandung 40132</span>
+<span class="font-body-sm text-body-sm text-outline mt-0.5">(Tepat di seberang halte kampus, 200m dari Monumen Perjuangan)</span>
+</div>
+</div>
+<div class="h-px w-full bg-surface-container-high my-space-xs"></div>
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-tertiary text-[22px] mt-0.5">access_time_filled</span>
+<div class="flex flex-col">
+<span class="font-body-md-bold text-body-md-bold text-on-surface">Jam Operasional Dine-in &amp; Takeaway</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Senin – Minggu: 10.00 – 22.00 WIB</span>
+<span class="font-body-sm text-body-sm text-outline mt-0.5">(Pesanan terakhir dapur kasir pukul 21.30 WIB)</span>
+</div>
+</div>
+</div>
+<!-- Facilities & Amenities (FR-72) -->
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-sm">Fasilitas &amp; Kenyamanan Kedai</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm mb-space-lg">
+<div class="p-space-sm bg-surface-container-low rounded-lg flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">groups</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">60 Kursi santai &amp; meja panjang komunal</span>
+</div>
+<div class="p-space-sm bg-surface-container-low rounded-lg flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center text-secondary shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">power</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Wi-Fi kencang &amp; colokan di setiap sudut meja</span>
+</div>
+<div class="p-space-sm bg-surface-container-low rounded-lg flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface-variant shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">local_parking</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Parkir motor luas &amp; 5 slot parkir mobil</span>
+</div>
+<div class="p-space-sm bg-surface-container-low rounded-lg flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center text-tertiary shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">mosque</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Musala nyaman &amp; toilet higienis</span>
+</div>
+<div class="p-space-sm bg-surface-container-low rounded-lg flex items-center gap-space-sm sm:col-span-2">
+<div class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">air</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Area semi-outdoor sejuk dengan sirkulasi udara alami Bandung</span>
+</div>
+</div>
+<!-- Metode Pembayaran di Kasir (FR-72, Rules A-8) -->
+<div class="bg-surface-container-high/60 rounded-xl p-space-md mb-space-lg">
+<div class="flex items-center gap-space-xs mb-space-xs">
+<span class="material-symbols-outlined text-on-surface text-[20px]">payments</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Metode Pembayaran Kasir</h4>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-sm">
+              Melayani pembayaran langsung di kasir: <strong>Tunai, QRIS (Semua Bank &amp; E-Wallet), Kartu Debit, GoPay, OVO, ShopeePay, dan DANA</strong>.
+            </p>
+<div class="inline-flex items-center gap-space-xs text-xs font-medium text-outline">
+<span class="material-symbols-outlined text-[16px] text-tertiary">lock</span>
+<span class="">Pesan online? Bayar lewat QRIS atau transfer dari bank mana pun. Detailnya ada di <a class="underline font-semibold" href="menu.html#cara-bayar">halaman Menu</a>.</span>
+</div>
+</div>
+<!-- Direct action buttons -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<a class="h-[52px] px-[28px] rounded-full bg-primary-container text-on-primary font-button-text text-button-text inline-flex items-center justify-center gap-space-xs transition-all hover:bg-primary active:translate-y-px shadow-sm" href="https://maps.google.com/?q=Jl.+Dipati+Ukur+No.+27+Bandung" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">directions</span>
+<span class="">Buka Google Maps / Petunjuk Arah</span>
+</a>
+</a>
+</div>
+</div>
+<!-- Right Column: Interactive Map Preview & Ambience Photos -->
+<div class="lg:col-span-6 flex flex-col gap-space-md">
+<!-- Styled Map Card -->
+<div class="relative w-full rounded-2xl overflow-hidden bg-surface-container-low shadow-md">
+<!-- Map Container Hook using data-location -->
+<div class="w-full h-80 sm:h-96 bg-cover bg-center relative cursor-pointer" data-location="Jl. Dipati Ukur No. 27, Bandung, Jawa Barat" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAZ0cSaV6-Z26eTReWJIKq59Jl3urQvdaFwbtm5b6-Yqtc1D2WV76OXc9K1NsJCijTvXG81aRzL5zADClSTyHytFIwvmEGbn4MFqXIAvmoiFQPQx2aRC0xPAt9cgx6DhRUNWc0KrsEl0l7QS49Mu7Jp8ykN8LejiMoXQ0EZbgk-CnrqnFTLFWr9j565XV_MsriglIvCcaWqfES_O-k-gN_ii0-vVUtBjGa2Dfi0aLs')">
+<!-- Map Card Overlay Header -->
+<div class="absolute top-4 left-4 right-4 z-10 flex items-center justify-between p-space-sm rounded-xl bg-surface-container-lowest/90 backdrop-blur-sm shadow-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[24px]">local_fire_department</span>
+<div>
+<div class="font-body-md-bold text-body-md-bold text-on-surface leading-tight">Kedai Dapur Sambal Kala</div>
+<div class="text-[12px] text-on-surface-variant">Dipati Ukur No. 27, Coblong, Bandung</div>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-secondary/15 text-secondary text-xs font-bold flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span> Buka Sekarang
+                </span>
+</div>
+<!-- Interactive Pin Visual Centerpiece -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="relative flex flex-col items-center">
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-xl animate-bounce">
+<span class="material-symbols-outlined text-[26px]">restaurant</span>
+</div>
+<div class="px-3 py-1 bg-inverse-surface text-inverse-on-surface text-xs font-bold rounded-full shadow-md mt-1">
+                    Jl. Dipati Ukur 27
+                  </div>
+</div>
+</div>
+<!-- Map Bottom Meta Badge -->
+<div class="absolute bottom-4 left-4 right-4 z-10 flex items-center justify-between p-space-xs px-space-md rounded-lg bg-inverse-surface/85 backdrop-blur-sm text-inverse-on-surface text-xs">
+<span class="">Radius 1.5 km dari ITB &amp; UNPAD DU</span>
+<span class="font-medium text-tertiary-fixed">Zona Antar Cepat GoFood/GrabFood</span>
+</div>
+</div>
+</div>
+<!-- Ambience Mini Gallery -->
+<div class="grid grid-cols-2 gap-space-md">
+<div class="relative group rounded-xl overflow-hidden aspect-[4/3] bg-surface-container-low shadow-sm">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="A warm, lively indoor scene at Dapur Sambal Kala eatery in Dipati Ukur Bandung, featuring happy Indonesian university students sitting around rustic wooden communal tables with laptops, notebooks, and fiery sambal bowls under warm ambient pendant lights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwJ7QRJYzjaWnPtl3c9ISCvTeseTc7HZvskp4CaCi_tbkRhWMwwb7-Gfv7UpP5YEzaJhPiIbYm_2RTCAFvTwJKhhSWf1C2isAIoQKRS20L9VOvnsDsQWXCEl5q4tVBAuEF4MG6KrX0tuNDNnIrFXfN6tP4rGbI6ruwNfDCB3xqOo5xkgn2C68ao_8jjQY8WJeS07lfbV3aYAy1ZgydyB0Ogbj8j56i-x35n3i_wg8">
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-transparent flex items-end p-space-sm">
+<span class="text-surface-container-lowest font-body-sm text-body-sm font-semibold">Suasana Nugas &amp; Santap Komunal</span>
+</div>
+</div>
+<div class="relative group rounded-xl overflow-hidden aspect-[4/3] bg-surface-container-low shadow-sm">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="An energetic evening outdoor gathering at Dapur Sambal Kala restaurant terrace in Bandung, showing close friends laughing, sharing dishes of fried chicken, lalapan, and stone cobek mortars filled with bright red sambal under strings of warm fairy lights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdNQncLkJ_68WfSk_RfEMWX7I3--HdyCgJJ9NWLFP5gY-Gpqp209lmiRjlMUBS0aYNoQ2dYqV5-39oY7kBitTnGUMjxKEeq70yX8yJnbluiVHFd3QpQ3hBDdOqsmX0yHWRD0F5XKvxI7EEZNcpd5GAui7CSzQDP8iOP-xRd4UGfbJ7z2iuLUyXO6wW68bk8UgCr5SLlf63gYW0tK4q7HlfAQVMS1ZDEBuq49jky8g">
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-transparent flex items-end p-space-sm">
+<span class="text-surface-container-lowest font-body-sm text-body-sm font-semibold">Area Teras Malam &amp; Nongkrong</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 3. Dapur Produksi & Cloud Kitchen (FR-70, Distinction Box) -->
+
+<section class="fx-fade w-full bg-surface py-space-lg">
+<div class="site-container">
+<div class="bg-surface-container rounded-2xl p-space-lg md:p-space-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-space-lg shadow-sm">
+<div class="flex items-start gap-space-md max-w-3xl">
+<div class="w-14 h-14 rounded-2xl bg-surface-container-lowest flex items-center justify-center text-outline shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[32px] text-outline">factory</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs flex-wrap mb-1">
+<h3 class="font-headline-md text-headline-md text-on-surface">Dapur Produksi &amp; Cloud Kitchen Cihampelas</h3>
+<span class="px-space-xs py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-tag text-label-tag">
+                Khusus Produksi &amp; Kurir Online (Tidak Melayani Dine-in)
+              </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-xs">
+<strong>Alamat:</strong> Jl. Cihampelas No. 118, Cipaganti, Kec. Coblong, Kota Bandung 40131
+            </p>
+<p class="font-body-sm text-body-sm text-outline">
+              Fasilitas higienis pengolahan batch sambal botolan resmi serta dapur pusat pemenuhan armada online GoFood, GrabFood, dan ShopeeFood area barat Bandung. Pelanggan makan di tempat disilakan menuju <strong>Kedai Dipati Ukur No. 27</strong>.
+            </p>
+</div>
+</div>
+<div class="shrink-0 flex flex-col gap-2 w-full md:w-auto">
+<div class="px-4 py-2 rounded-xl bg-surface-container-lowest text-center md:text-left shadow-sm">
+<span class="block text-xs font-semibold text-outline uppercase tracking-wider">Jam Operasional Dapur</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">09.00 – 21.00 WIB</span>
+</div>
+<a class="h-10 px-4 rounded-full bg-surface-container-highest text-on-surface font-body-sm text-body-sm font-semibold inline-flex items-center justify-center gap-1 hover:bg-surface-container-high transition-colors" href="https://maps.google.com/?q=Jl.+Cihampelas+No.+118+Bandung" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">map</span>
+<span class="">Titik Khusus Kurir</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 4. Kanal Kontak Terpisah (FR-73, Schema Contacts) -->
+
+</div></main>
+
+<!-- Tombol WhatsApp melayang -->
+<aside class="fixed bottom-space-lg right-space-lg z-50">
+  <a class="h-[56px] px-[36px] rounded-full bg-secondary text-on-secondary font-button-text text-button-text flex items-center gap-space-sm shadow-[0_10px_25px_-5px_rgba(74,10,12,0.18),0_8px_10px_-6px_rgba(74,10,12,0.10)] transition-all hover:bg-on-secondary-fixed-variant active:translate-y-px"
+     href="https://wa.me/" data-order="chat" rel="noopener noreferrer" target="_blank">
+    <span class="material-symbols-outlined text-[20px]">chat</span>
+    <span>Pesan via WhatsApp</span>
+  </a>
+</aside>
+
+<!-- Footer -->
+<footer class="w-full bg-inverse-surface text-inverse-on-surface border-t border-outline-variant/20 pt-space-xl pb-space-lg">
+  <div class="site-container">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-desktop pb-space-xl">
+
+      <!-- Brand -->
+      <div class="lg:col-span-4 flex flex-col gap-space-sm">
+        <div class="flex items-center gap-space-xs">
+          <span class="font-headline-md text-headline-md tracking-tight text-surface-container-lowest">Dapur Sambal Kala</span>
+          <span class="material-symbols-outlined text-primary-fixed-dim text-[20px]">local_fire_department</span>
+        </div>
+        <p class="font-body-md text-body-md text-surface-dim font-medium italic">Pedasnya Bikin Kangen</p>
+        <p class="font-body-sm text-body-sm text-surface-container-high max-w-sm mt-space-xs">
+          Warung sambal modern racikan khas Bandung dengan bumbu rempah terasi matang dan cabe rawit pilihan.
+        </p>
+      </div>
+
+      <!-- Navigasi Cepat -->
+<div class="lg:col-span-2 flex flex-col gap-space-xs">
+  <h4 class="font-headline-sm text-headline-sm text-surface-container-lowest mb-space-xs">Navigasi Cepat</h4>
+  <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="menu.html">Menu</a>
+  <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="catering.html">Catering</a>
+  <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="kerja-sama.html">Kerja Sama</a>
+  <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="lokasi.html">Lokasi &amp; Fasilitas</a>
+  <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="faq.html">FAQ</a>
+</div>
+
+      <!-- Lokasi & Jam Buka -->
+      <div class="lg:col-span-2 flex flex-col gap-space-xs">
+        <h4 class="font-headline-sm text-headline-sm text-surface-container-lowest mb-space-xs">Lokasi &amp; Jam Buka</h4>
+        <p class="font-body-md text-body-md text-surface-container-high">Jl. Dipati Ukur No. 27, Bandung</p>
+        <p class="font-body-sm text-body-sm text-surface-dim">Setiap hari 10.00 - 22.00 WIB</p>
+      </div>
+
+      <!-- Pesan Online -->
+      <div class="lg:col-span-2 flex flex-col gap-space-xs">
+        <h4 class="font-headline-sm text-headline-sm text-surface-container-lowest mb-space-xs">Pesan Online</h4>
+        <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="#" data-link="gofood">GoFood</a>
+        <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="#" data-link="grabfood">GrabFood</a>
+        <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="#" data-link="shopeefood">ShopeeFood</a>
+      </div>
+
+      <!-- Kontak Kami -->
+      <div class="lg:col-span-2 flex flex-col gap-space-xs">
+        <h4 class="font-headline-sm text-headline-sm text-surface-container-lowest mb-space-xs">Kontak Kami</h4>
+        <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="#" data-link="instagram">Instagram @dapursambalkala</a>
+        <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="#" data-link="tiktok">TikTok @dapursambalkala</a>
+      </div>
+
+    </div>
+
+    <!-- Hak cipta -->
+    <div class="pt-space-lg border-t border-outline-variant/15 flex flex-col md:flex-row items-center justify-between gap-space-md">
+      <p class="font-body-sm text-body-sm text-surface-dim text-center md:text-left">© 2026 Dapur Sambal Kala.</p>
+    </div>
+  </div>
+</footer>
+  <script src="js/main.js?v=anim3"></script>
+  <script src="js/search-data.js?v=anim3"></script>
+  <script src="js/search.js?v=anim3"></script>
+  <script src="js/lokasi.js?v=anim3"></script>
+</body>
+</html>

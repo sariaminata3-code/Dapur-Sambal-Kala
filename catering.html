@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catering Box — Dapur Sambal Kala</title>
+  <meta name="description" content="Dapur Sambal Kala — warung sambal modern racikan khas Bandung. Pedasnya Bikin Kangen.">
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
+
+  <!-- Tailwind (CDN) + konfigurasi warna/tipografi -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js?v=anim3"></script>
+
+  <!-- CSS kustom -->
+  <link rel="stylesheet" href="css/style.css?v=anim3">
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary selection:text-on-primary">
+<div class="topbar" id="topbar"><div class="site-container"></div></div>
+
+<header class="fixed top-14 left-0 right-0 z-40 bg-surface-container-lowest border-b border-outline-variant/40"><div class="h-20 site-container flex items-center justify-between"><a class="flex items-center gap-space-xs group" data-path="home" href="index.html"><span class="font-headline-md text-headline-md tracking-tight text-on-surface">Dapur <strong class="brand-sambal">SAMBAL</strong> Kala</span><span class="material-symbols-outlined text-primary text-[22px] transition-transform duration-200 group-hover:scale-125">local_fire_department</span></a><nav class="hidden lg:flex items-center gap-space-lg" data-active-classes="text-primary font-body-md-bold text-body-md-bold"><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="menu" href="menu.html">Menu</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="catering" href="catering.html">Catering</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="kerja-sama" href="kerja-sama.html">Kerja Sama</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="lokasi" href="lokasi.html">Lokasi &amp; Fasilitas</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="faq" href="faq.html">FAQ</a></nav><div class="flex items-center gap-space-md"><a class="h-[52px] px-[28px] rounded-full bg-primary-container text-on-primary font-button-text text-button-text inline-flex items-center justify-center transition-all hover:bg-primary active:translate-y-px" data-path="order-checkout" href="menu.html" data-order="checkout">Pesan Sekarang</a></div></div></header>
+
+<main class="w-full pt-[8.5rem] bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- HERO SECTION -->
+
+<section class="fx-fade-load w-full bg-inverse-surface text-inverse-on-surface py-space-xl lg:py-[72px] site-px relative overflow-hidden">
+<div class="max-w-[1400px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-center">
+<!-- Left Content -->
+<div class="lg:col-span-7 flex flex-col gap-space-md z-10">
+<div class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-surface-container-highest/15 text-tertiary-fixed w-fit">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span class="font-label-tag text-label-tag tracking-wider uppercase">Layanan Resmi Catering Box</span>
+</div>
+<h1 class="font-display-hero text-display-hero text-surface-container-lowest leading-tight">
+          Perut Kenyang, <br><span class="text-primary-fixed-dim">Rapat Lancar.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-surface-container-high max-w-xl">
+          Nasi kotak higienis dengan cita rasa rempah khas Bandung untuk rapat, seminar kampus, dan acara komunitas. Disiapkan segar, diantar pas waktu.
+        </p>
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs">
+<a class="h-[52px] px-[28px] rounded-full bg-primary-container text-on-primary font-button-text text-button-text inline-flex items-center justify-center transition-all hover:bg-primary active:translate-y-px" href="#form-catering">
+            Ajukan Pemesanan
+          </a>
+<a class="h-[52px] px-[28px] rounded-full bg-surface-container-lowest/10 text-surface-container-lowest font-button-text text-button-text inline-flex items-center justify-center transition-all hover:bg-surface-container-lowest/20 active:translate-y-px" href="#paket-menu">
+            Lihat Paket Menu
+          </a>
+</div>
+<!-- Trust Badges Bar -->
+<div class="pt-space-md flex flex-wrap items-center gap-space-lg text-surface-dim font-body-sm text-body-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary-fixed text-[20px]">soup_kitchen</span>
+<span class="">Ulek Dadakan Sambal Fresh</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-tertiary-fixed text-[20px]">cloud_download</span>
+<span class="">Minimal H-1 Pemesanan</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary-fixed-dim text-[20px]">local_shipping</span>
+<span class="">Pengantaran Area Bandung</span>
+</div>
+</div>
+</div>
+<!-- Right Visual Feature Bento -->
+<div class="lg:col-span-5 relative">
+<div class="bg-surface-container-lowest/10 backdrop-blur-md rounded-xl p-space-lg text-surface-container-lowest flex flex-col gap-space-md relative">
+<div class="relative w-full h-[260px] rounded-lg overflow-hidden bg-surface-container-highest/20">
+<img class="w-full h-full object-cover zoom-foto" data-alt="Overhead photo of authentic Indonesian catering bento meal box by Dapur Sambal Kala featuring golden fried chicken, sambal matah in a leaf cup, steaming fluffy white rice, fresh cucumber and basil lalap, crispy tofu, neatly packaged for corporate office meeting in Bandung." src="images/catering/beef rendang.jpeg">
+<div class="absolute top-space-sm left-space-sm bg-tertiary-fixed-dim text-on-tertiary-fixed font-label-tag text-label-tag px-space-sm py-1 rounded-full uppercase tracking-wider">
+              Kemasan Higienis Tebal
+            </div>
+<div class="absolute bottom-space-sm right-space-sm bg-inverse-surface/85 backdrop-blur-sm text-surface-container-lowest px-space-sm py-1 rounded-full font-body-sm text-body-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary-fixed text-[16px]">eco</span>
+<span class="">Food Grade &amp; Eco-Pack</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-lg p-space-md text-on-surface flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[22px]">restaurant</span>
+</div>
+<div>
+<p class="font-body-md-bold text-body-md-bold text-on-surface">Paket Box Kala Spesial</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Lengkap lauk, sambal, kerupuk &amp; cutlery set</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-tag text-label-tag text-on-surface-variant block">Mulai</span>
+<span class="font-price-md text-price-md text-primary">Rp28.000</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- HIGHLIGHT RULES / KETENTUAN TEGAS (Turmeric Strip) -->
+
+<section class="fx-fade w-full bg-tertiary-fixed text-on-tertiary-fixed py-space-md site-px">
+<div class="max-w-[1400px] mx-auto grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="flex items-center gap-space-sm p-space-sm rounded-lg bg-surface-container-lowest/40">
+<div class="w-12 h-12 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">inventory_2</span>
+</div>
+<div>
+<span class="font-headline-sm text-headline-sm block">Minimal 20 Box</span>
+<p class="font-body-sm text-body-sm text-on-tertiary-fixed-variant leading-snug">Jumlah batas minimal pemesanan catering demi menjaga kualitas racikan.</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm p-space-sm rounded-lg bg-surface-container-lowest/40">
+<div class="w-12 h-12 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">event_available</span>
+</div>
+<div>
+<span class="font-headline-sm text-headline-sm block">Pesan Maksimal H-1</span>
+<p class="font-body-sm text-body-sm text-on-tertiary-fixed-variant leading-snug">Order sebelum 15:00 WIB agar cabe rawit dan bumbu dimasak segar di hari H.</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm p-space-sm rounded-lg bg-surface-container-lowest/40">
+<div class="w-12 h-12 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">schedule</span>
+</div>
+<div>
+<span class="font-headline-sm text-headline-sm block">Tepat Waktu Bandung</span>
+<p class="font-body-sm text-body-sm text-on-tertiary-fixed-variant leading-snug">Armada antar khusus siap kirim Dipati Ukur, Dago, Pasteur, hingga Buahbatu.</p>
+</div>
+</div>
+</div>
+</section>
+
+
+<!-- MENU PACKAGES & INTERACTIVE ESTIMATOR -->
+
+<section class="fx-fade w-full bg-surface py-space-xl site-px" id="paket-menu">
+<div class="max-w-[1400px] mx-auto flex flex-col gap-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-tag text-label-tag text-primary uppercase tracking-widest">Pilihan Menu Utama Catering Box</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Paket Catering Box Kala</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Setiap paket sudah dilengkapi Nasi Pandan Wangi pulen, Tahu/Tempe Bacem goreng, Lalapan, Kerupuk, dan Set Alat Makan.</p>
+</div>
+<div class="inline-flex items-center gap-2 px-space-md py-space-xs rounded-full bg-surface-container text-on-surface font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">verified_user</span>
+<span class="">Bumbu rempah asli 100% tanpa pengawet</span>
+</div>
+</div>
+<!-- 4 Package Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-desktop">
+<!-- Paket 1 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col justify-between transition-all hover:translate-y-[-2px]">
+<div>
+<div class="h-44 w-full relative bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover normal-foto product-fx" data-alt="Crispy Indonesian fried smashed chicken geprek with fragrant shallot lemongrass sambal matah on top, served with golden brown fried tempeh and fresh cucumber slices on a rustic plate." src="images/catering/ayam geprek.jpeg">
+<span class="absolute top-space-xs right-space-xs bg-primary text-on-primary font-label-tag text-label-tag px-space-xs py-0.5 rounded-full">
+                Paling Favorit
+              </span>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Ayam Geprek Sambal Matah</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+                Ayam krispi tanpa tulang juicy dengan taburan serai, daun jeruk, bawang merah iris, dan cabe rawit wangi minyak kelapa.
+              </p>
+<!-- Spice Meter Level 2 -->
+<div class="pt-space-xs flex items-center gap-2">
+<div class="flex items-center text-primary text-[16px] heat-lv-2">
+</div>
+</div>
+</div>
+</div>
+<div class="p-space-md pt-0 flex items-center justify-between mt-space-sm">
+<div>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Harga</span>
+<span class="font-price-md text-price-md text-on-surface">Rp28.000<span class="font-body-sm text-body-sm font-normal text-on-surface-variant">/box</span></span>
+</div>
+</div>
+</div>
+<!-- Paket 2 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col justify-between transition-all hover:translate-y-[-2px]">
+<div>
+<div class="h-44 w-full relative bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover normal-foto product-fx" data-alt="Tender stir-fried squid in green chili sambal ijo with green tomatoes and lime leaves, alongside warm white jasmine rice, packaged inside a tidy eco box." src="images/catering/cumi sambel ijo.jpeg">
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Cumi Asin Sambal Ijo</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+                Cumi empuk gurih dimasak dengan ulekan cabai hijau tanjung, tomat hijau segar, dan daun salam yang gurih beraroma.
+              </p>
+<!-- Spice Meter Level 3 -->
+<div class="pt-space-xs flex items-center gap-2">
+<div class="flex items-center text-primary text-[16px] heat-lv-3">
+</div>
+</div>
+</div>
+</div>
+<div class="p-space-md pt-0 flex items-center justify-between mt-space-sm">
+<div>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Harga</span>
+<span class="font-price-md text-price-md text-on-surface">Rp35.000<span class="font-body-sm text-body-sm font-normal text-on-surface-variant">/box</span></span>
+</div>
+</div>
+</div>
+<!-- Paket 3 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col justify-between transition-all hover:translate-y-[-2px]">
+<div>
+<div class="h-44 w-full relative bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover zoom-foto product-fx" data-alt="Rich dark Indonesian slow-cooked beef rendang cubes sprinkled with toasted coconut flakes alongside fresh yellow pickled vegetables in a premium banquet box." src="images/catering/beef rendang.jpeg">
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Beef Rendang</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+                Daging sapi empuk dimasak perlahan 6 jam dengan santan kental dan sangrai kelapa rempah minang yang meresap sempurna.
+              </p>
+<!-- Spice Meter Level 1 -->
+<div class="pt-space-xs flex items-center gap-2">
+<div class="flex items-center text-primary text-[16px] heat-lv-1">
+</div>
+</div>
+</div>
+</div>
+<div class="p-space-md pt-0 flex items-center justify-between mt-space-sm">
+<div>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Harga</span>
+<span class="font-price-md text-price-md text-on-surface">Rp38.000<span class="font-body-sm text-body-sm font-normal text-on-surface-variant">/box</span></span>
+</div>
+</div>
+</div>
+<!-- Paket 4 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col justify-between transition-all hover:translate-y-[-2px]">
+<div>
+<div class="h-44 w-full relative bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover normal-foto product-fx" data-alt="Vegetarian Indonesian lunch box with pressed golden tempeh penyet seasoned with chili paste, crispy tofu cubes, blanched long beans, and fried shallots." src="images/catering/tempe penyet.jpeg">
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Tempe Penyet Komplit</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+                Tempe kedelai lokal goreng renyah dipenyet sambal terasi matang hangat, disajikan dengan bakwan jagung dan urap sayur.
+              </p>
+<!-- Spice Meter Level 2 -->
+<div class="pt-space-xs flex items-center gap-2">
+<div class="flex items-center text-primary text-[16px] heat-lv-2">
+</div>
+</div>
+</div>
+</div>
+<div class="p-space-md pt-0 flex items-center justify-between mt-space-sm">
+<div>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Harga</span>
+<span class="font-price-md text-price-md text-on-surface">Rp25.000<span class="font-body-sm text-body-sm font-normal text-on-surface-variant">/box</span></span>
+</div>
+</div>
+</div>
+</div>
+<!-- INTERACTIVE ESTIMATION CALCULATOR WIDGET -->
+<div class="w-full bg-surface-container-high rounded-xl p-space-lg text-on-surface">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-center">
+<div class="lg:col-span-5 flex flex-col gap-space-xs">
+<span class="font-label-tag text-label-tag text-primary uppercase tracking-wider">Kalkulator Estimasi Anggaran</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Hitung Biaya Nasi Kotak Acara</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Tentukan porsi dan paket pilihan untuk mendapatkan estimasi total harga instan yang siap diajukan ke bendahara kantor/kampus.
+            </p>
+</div>
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-lg p-space-md flex flex-col gap-space-md">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Select Menu -->
+<div class="flex flex-col gap-1">
+<label class="font-body-sm-bold text-body-sm-bold text-on-surface" for="calc-menu">Pilih Varian Paket</label>
+<select class="h-12 px-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none" id="calc-menu" onchange="calculateEstimate()">
+<option data-name="Ayam Geprek Sambal Matah" value="28000">Ayam Geprek Sambal Matah (Rp28.000)</option>
+<option data-name="Cumi Asin Sambal Ijo" value="35000">Cumi Asin Sambal Ijo (Rp35.000)</option>
+<option data-name="Beef Rendang Bowl Box" value="38000">Beef Rendang Bowl Box (Rp38.000)</option>
+<option data-name="Tempe Penyet Komplit" value="25000">Tempe Penyet Komplit (Rp25.000)</option>
+</select>
+</div>
+<!-- Input Count -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-center">
+<label class="font-body-sm-bold text-body-sm-bold text-on-surface" for="calc-count">Jumlah Pesanan Box</label>
+<span class="text-xs text-primary font-medium">Min. 20 Box</span>
+</div>
+<div class="flex items-center gap-2">
+<input class="h-12 w-full px-3 rounded-lg bg-surface-container-low text-on-surface font-headline-sm text-headline-sm focus:outline-none" id="calc-count" min="20" oninput="calculateEstimate()" type="number" value="20">
+<span class="font-body-md-bold text-body-md-bold text-on-surface-variant pr-2">Box</span>
+</div>
+</div>
+</div>
+<!-- Output Bar -->
+<div class="pt-space-sm border-t border-outline-variant/30 flex flex-col md:flex-row items-center justify-between gap-space-sm">
+<div>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Estimasi Total Biaya:</span>
+<span class="font-headline-lg text-headline-lg text-primary" id="calc-total-display">Rp560.000</span>
+</div>
+<button class="h-11 px-5 rounded-full bg-primary-container text-on-primary font-button-text text-button-text flex items-center gap-2 hover:bg-primary transition-all active:translate-y-px" onclick="applyEstimateToForm()">
+<span class="material-symbols-outlined text-[18px]">forward_to_inbox</span>
+<span class="">Terapkan ke Formulir</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 4-STEP ORDER FLOW (Bernomor sequence) -->
+
+<section class="fx-fade w-full bg-surface-container-low py-space-xl site-px">
+<div class="max-w-[1400px] mx-auto flex flex-col gap-space-lg">
+<div class="text-center max-w-xl mx-auto flex flex-col gap-space-xs">
+<span class="font-label-tag text-label-tag text-primary uppercase tracking-widest">Alur Pemesanan Mudah</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">4 Langkah Praktis Sampai ke Meja Rapat</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Tanpa birokrasi berbelit, cepat terkonfirmasi dengan tim katering Dapur Sambal Kala.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-desktop">
+<!-- Step 1 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl flex flex-col gap-space-sm relative">
+<div class="w-12 h-12 rounded-full bg-surface-container-high text-primary font-headline-md text-headline-md flex items-center justify-center">
+            1
+          </div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Isi Formulir Permintaan</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Lengkapi nama PIC, jumlah box (min. 20), dan tanggal acara di formulir bawah ini.
+          </p>
+</div>
+<!-- Step 2 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl flex flex-col gap-space-sm relative">
+<div class="w-12 h-12 rounded-full bg-surface-container-high text-primary font-headline-md text-headline-md flex items-center justify-center">
+            2
+          </div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Konfirmasi via WhatsApp</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Admin katering kami langsung memvalidasi slot jadwal, tingkat kepedasan, &amp; ketersediaan bahan.
+          </p>
+</div>
+<!-- Step 3 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl flex flex-col gap-space-sm relative">
+<div class="w-12 h-12 rounded-full bg-surface-container-high text-primary font-headline-md text-headline-md flex items-center justify-center">
+            3
+          </div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Jadwal &amp; Pembayaran</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Kunci jadwal dengan invoice resmi, DP 50% atau pelunasan melalui Transfer Bank / QRIS.
+          </p>
+</div>
+<!-- Step 4 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl flex flex-col gap-space-sm relative">
+<div class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container font-headline-md text-headline-md flex items-center justify-center">
+            4
+          </div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Dimasak Segar &amp; Diantar</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Dapur mulai memasak pada hari H agar kondisi makanan hangat dan lezat saat tiba di lokasi.
+          </p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FORMULIR PERMINTAAN CATERING (WA SENDER) -->
+
+<section class="fx-fade w-full bg-surface py-space-xl site-px" id="form-catering">
+<div class="max-w-[1400px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-start">
+<!-- Form Explainer Sidebar -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-tag text-label-tag text-primary uppercase tracking-widest">Konsultasi Bebas Biaya</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Ajukan Pesanan Catering Box Sekarang</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Formulir ini akan otomatis membuat template pesan resmi yang langsung terhubung ke WhatsApp PIC katering kami untuk respons instan.
+          </p>
+</div>
+<div class="bg-surface-container p-space-md rounded-xl flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs text-on-surface font-body-md-bold text-body-md-bold">
+<span class="material-symbols-outlined text-secondary text-[22px]">support_agent</span>
+<span class="">Butuh Penyesuaian Anggaran Khusus?</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Punya budget khusus dari kampus atau kantor? Diskusikan dengan kami. Tim Dapur Sambal Kala siap meracik menu paket kustom yang sesuai tanpa mengurangi kelezatan.
+          </p>
+<div class="flex items-center gap-2 pt-2 text-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary text-[16px]">info</span>
+<span class="">Sertifikat halal sedang dalam proses pengurusan.</span>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-highest/40 flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[28px]">local_shipping</span>
+<div>
+<span class="font-body-md-bold text-body-md-bold text-on-surface block">Area Antar Bandung Raya</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Dikirim dengan box kurir tahan panas</span>
+</div>
+</div>
+</div>
+<!-- Main Form Card -->
+<div class="lg:col-span-7 bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<form class="flex flex-col gap-space-md" id="cateringForm" onsubmit="sendCateringWhatsApp(event)">
+<!-- Row 1: Name & Institution -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-1">
+<label class="font-body-sm-bold text-body-sm-bold text-on-surface" for="form-pic">Nama Lengkap PIC *</label>
+<input class="h-12 px-space-md rounded-lg bg-surface-container-lowest border-0 bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/40 font-body-md text-body-md focus:outline-none focus:ring-1 focus:ring-on-surface" id="form-pic" placeholder="Contoh: Rian Anggoro" required="" type="text">
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-body-sm-bold text-body-sm-bold text-on-surface" for="form-instansi">Instansi / Komunitas *</label>
+<input class="h-12 px-space-md rounded-lg bg-surface-container-lowest border-0 bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/40 font-body-md text-body-md focus:outline-none focus:ring-1 focus:ring-on-surface" id="form-instansi" placeholder="Contoh: BEM Unpad / PT Solusi Digital" required="" type="text">
+</div>
+</div>
+<!-- Row 2: Date & Time -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-1">
+<label class="font-body-sm-bold text-body-sm-bold text-on-surface" for="form-tanggal">Tanggal Acara (Min. H-1) *</label>
+<input class="h-12 px-space-md rounded-lg bg-surface-container-lowest border-0 bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-1 focus:ring-on-surface" id="form-tanggal" required="" type="date">
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-body-sm-bold text-body-sm-bold text-on-surface" for="form-jam">Waktu Santap / Tiba *</label>
+<input class="h-12 px-space-md rounded-lg bg-surface-container-lowest border-0 bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-1 focus:ring-on-surface" id="form-jam" required="" type="time">
+</div>
+</div>
+<!-- Row 3: Menu Option & Box Count -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-1">
+<label class="font-body-sm-bold text-body-sm-bold text-on-surface" for="form-pilihan-menu">Pilihan Menu Utama *</label>
+<select class="h-12 px-space-md rounded-lg bg-surface-container-lowest border-0 bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-1 focus:ring-on-surface" id="form-pilihan-menu">
+<option value="Ayam Geprek Sambal Matah (Rp28.000)">Ayam Geprek Sambal Matah (Rp28.000)</option>
+<option value="Cumi Asin Sambal Ijo (Rp35.000)">Cumi Asin Sambal Ijo (Rp35.000)</option>
+<option value="Beef Rendang Bowl Box (Rp38.000)">Beef Rendang Bowl Box (Rp38.000)</option>
+<option value="Tempe Penyet Komplit Vegetarian (Rp25.000)">Tempe Penyet Komplit Vegetarian (Rp25.000)</option>
+<option value="Campur Varian (Diskusikan via WA)">Campur Varian (Kombinasi Berbeda)</option>
+</select>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-center">
+<label class="font-body-sm-bold text-body-sm-bold text-on-surface" for="form-box-count">Jumlah Box *</label>
+<span class="text-xs text-primary font-semibold">Minimal 20 box</span>
+</div>
+<input class="h-12 px-space-md rounded-lg bg-surface-container-lowest border-0 bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-1 focus:ring-on-surface" id="form-box-count" min="20" required="" type="number" value="20">
+</div>
+</div>
+<!-- Row 4: Lokasi Pengantaran -->
+<div class="flex flex-col gap-1">
+<label class="font-body-sm-bold text-body-sm-bold text-on-surface" for="form-lokasi">Alamat Pengiriman di Bandung *</label>
+<input class="h-12 px-space-md rounded-lg bg-surface-container-lowest border-0 bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/40 font-body-md text-body-md focus:outline-none focus:ring-1 focus:ring-on-surface" id="form-lokasi" placeholder="Contoh: Gedung Rektorat Lt. 3, Jl. Dipati Ukur Bandung" required="" type="text">
+</div>
+<!-- Row 5: Catatan Khusus -->
+<div class="flex flex-col gap-1">
+<label class="font-body-sm-bold text-body-sm-bold text-on-surface" for="form-catatan">Catatan Tambahan / Preferensi Pedas</label>
+<textarea class="p-space-md rounded-lg bg-surface-container-lowest border-0 bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/40 font-body-md text-body-md focus:outline-none focus:ring-1 focus:ring-on-surface resize-none" id="form-catatan" placeholder="Contoh: Sambal minta dipisah dalam cup kecil, 10 box level 1 dan 10 box level 3, minta sendok set ekstra." rows="4"></textarea>
+</div>
+<!-- Submit Button -->
+<button class="h-[52px] w-full rounded-full bg-secondary text-on-secondary font-button-text text-button-text flex items-center justify-center gap-space-sm hover:bg-on-secondary-fixed-variant transition-all active:translate-y-px mt-space-xs" type="submit">
+<span class="material-symbols-outlined text-[22px]">chat</span>
+<span class="">Kirim Pesan via WhatsApp</span>
+</button>
+<p class="text-center font-body-sm text-body-sm text-on-surface-variant">
+            Data pesanan akan diformat otomatis dan diteruskan langsung ke WhatsApp Admin Catering Dapur Sambal Kala.
+          </p>
+</form>
+</div>
+</div>
+</section>
+
+</div></main>
+
+<!-- Tombol WhatsApp melayang -->
+<aside class="fixed bottom-space-lg right-space-lg z-50">
+  <a class="h-[56px] px-[36px] rounded-full bg-secondary text-on-secondary font-button-text text-button-text flex items-center gap-space-sm shadow-[0_10px_25px_-5px_rgba(74,10,12,0.18),0_8px_10px_-6px_rgba(74,10,12,0.10)] transition-all hover:bg-on-secondary-fixed-variant active:translate-y-px"
+     href="https://wa.me/" data-order="chat" rel="noopener noreferrer" target="_blank">
+    <span class="material-symbols-outlined text-[20px]">chat</span>
+    <span>Pesan via WhatsApp</span>
+  </a>
+</aside>
+
+<!-- Footer -->
+<footer class="w-full bg-inverse-surface text-inverse-on-surface border-t border-outline-variant/20 pt-space-xl pb-space-lg">
+  <div class="site-container">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-desktop pb-space-xl">
+
+      <!-- Brand -->
+      <div class="lg:col-span-4 flex flex-col gap-space-sm">
+        <div class="flex items-center gap-space-xs">
+          <span class="font-headline-md text-headline-md tracking-tight text-surface-container-lowest">Dapur Sambal Kala</span>
+          <span class="material-symbols-outlined text-primary-fixed-dim text-[20px]">local_fire_department</span>
+        </div>
+        <p class="font-body-md text-body-md text-surface-dim font-medium italic">Pedasnya Bikin Kangen</p>
+        <p class="font-body-sm text-body-sm text-surface-container-high max-w-sm mt-space-xs">
+          Warung sambal modern racikan khas Bandung dengan bumbu rempah terasi matang dan cabe rawit pilihan.
+        </p>
+      </div>
+
+      <!-- Navigasi Cepat -->
+<div class="lg:col-span-2 flex flex-col gap-space-xs">
+  <h4 class="font-headline-sm text-headline-sm text-surface-container-lowest mb-space-xs">Navigasi Cepat</h4>
+  <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="menu.html">Menu</a>
+  <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="catering.html">Catering</a>
+  <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="kerja-sama.html">Kerja Sama</a>
+  <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="lokasi.html">Lokasi &amp; Fasilitas</a>
+  <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="faq.html">FAQ</a>
+</div>
+
+      <!-- Lokasi & Jam Buka -->
+      <div class="lg:col-span-2 flex flex-col gap-space-xs">
+        <h4 class="font-headline-sm text-headline-sm text-surface-container-lowest mb-space-xs">Lokasi &amp; Jam Buka</h4>
+        <p class="font-body-md text-body-md text-surface-container-high">Jl. Dipati Ukur No. 27, Bandung</p>
+        <p class="font-body-sm text-body-sm text-surface-dim">Setiap hari 10.00 - 22.00 WIB</p>
+      </div>
+
+      <!-- Pesan Online -->
+      <div class="lg:col-span-2 flex flex-col gap-space-xs">
+        <h4 class="font-headline-sm text-headline-sm text-surface-container-lowest mb-space-xs">Pesan Online</h4>
+        <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="#" data-link="gofood">GoFood</a>
+        <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="#" data-link="grabfood">GrabFood</a>
+        <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="#" data-link="shopeefood">ShopeeFood</a>
+      </div>
+
+      <!-- Kontak Kami -->
+      <div class="lg:col-span-2 flex flex-col gap-space-xs">
+        <h4 class="font-headline-sm text-headline-sm text-surface-container-lowest mb-space-xs">Kontak Kami</h4>
+        <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="#" data-link="instagram">Instagram @dapursambalkala</a>
+        <a class="font-body-md text-body-md text-surface-container-high hover:text-surface-container-lowest transition-colors" href="#" data-link="tiktok">TikTok @dapursambalkala</a>
+      </div>
+
+    </div>
+
+    <!-- Hak cipta -->
+    <div class="pt-space-lg border-t border-outline-variant/15 flex flex-col md:flex-row items-center justify-between gap-space-md">
+      <p class="font-body-sm text-body-sm text-surface-dim text-center md:text-left">© 2026 Dapur Sambal Kala.</p>
+    </div>
+  </div>
+</footer>
+  <script src="js/main.js?v=anim3"></script>
+  <script src="js/search-data.js?v=anim3"></script>
+  <script src="js/search.js?v=anim3"></script>
+  <script src="js/catering.js?v=anim3"></script>
+</body>
+</html>
